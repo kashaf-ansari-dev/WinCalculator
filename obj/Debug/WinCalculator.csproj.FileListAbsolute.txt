@@ -1,0 +1,22 @@
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\bin\Debug\WinCalculator.exe.config
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\bin\Debug\WinCalculator.exe
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\bin\Debug\WinCalculator.pdb
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\obj\Debug\WinCalculator.csprojAssemblyReference.cache
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\obj\Debug\WinCalculator.Form1.resources
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\obj\Debug\WinCalculator.Properties.Resources.resources
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\obj\Debug\WinCalculator.csproj.GenerateResource.cache
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\obj\Debug\WinCalculator.exe
+C:\Users\Lab 2\source\repos\WinCalculator\WinCalculator\obj\Debug\WinCalculator.pdb
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\bin\Debug\WinCalculator.exe.config
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\bin\Debug\WinCalculator.exe
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\bin\Debug\WinCalculator.pdb
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.csproj.AssemblyReference.cache
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.csproj.SuggestedBindingRedirects.cache
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.Form1.resources
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.Properties.Resources.resources
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.csproj.GenerateResource.cache
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.csproj.CoreCompileInputs.cache
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.exe
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.pdb
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\bin\Debug\IrisSkin2.dll
+E:\FUUAST\Semester 5\Visual Programming\WinCalculatorTask\WinCalculator\obj\Debug\WinCalculator.csproj.CopyComplete
